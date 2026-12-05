@@ -11,8 +11,8 @@
       "/img/projects/corvette-positraction/thumbnail.png",
       "/img/projects/corvette-positraction/collection.png"
     ],
-    "clones_last_14_days": 11,
-    "clones_unique": 5,
+    "clones_last_14_days": 12,
+    "clones_unique": 6,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -27,8 +27,8 @@
     "images": [
       "/img/projects/sogen/thumbnail.png"
     ],
-    "clones_last_14_days": 11716,
-    "clones_unique": 522,
+    "clones_last_14_days": 11560,
+    "clones_unique": 504,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -43,8 +43,8 @@
     "images": [
       "/img/projects/SogenIOS/thumbnail.png"
     ],
-    "clones_last_14_days": 36,
-    "clones_unique": 31,
+    "clones_last_14_days": 39,
+    "clones_unique": 34,
     "visitors_last_14_days": 4,
     "visitors_unique": 4
   },
@@ -71,8 +71,8 @@
       "/img/projects/t3code/thumbnail.png",
       "/img/projects/t3code/testimonials.png"
     ],
-    "clones_last_14_days": 1526,
-    "clones_unique": 441,
+    "clones_last_14_days": 1521,
+    "clones_unique": 439,
     "visitors_last_14_days": 5,
     "visitors_unique": 5
   },
@@ -225,8 +225,8 @@
     "images": [
       "/img/projects/cuttlefish-rs/thumbnail.png"
     ],
-    "clones_last_14_days": 16,
-    "clones_unique": 12,
+    "clones_last_14_days": 18,
+    "clones_unique": 14,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -242,7 +242,7 @@
       "/img/projects/Charmventory/thumbnail.png"
     ],
     "clones_last_14_days": 13,
-    "clones_unique": 8,
+    "clones_unique": 9,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -257,8 +257,8 @@
     "images": [
       "/img/projects/twoteaspoons/thumbnail.png"
     ],
-    "clones_last_14_days": 14,
-    "clones_unique": 9,
+    "clones_last_14_days": 12,
+    "clones_unique": 8,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -293,10 +293,10 @@
     "date": "2025-02-06",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
-    "visitors_last_14_days": 1,
-    "visitors_unique": 1,
+    "clones_last_14_days": 3,
+    "clones_unique": 3,
+    "visitors_last_14_days": 2,
+    "visitors_unique": 2,
     "images": [
       "/img/projects/sha256-rs/thumbnail.png",
       "/img/projects/sha256-rs/k_chart.png",
@@ -336,8 +336,8 @@
     "date": "2024-08-07",
     "visibility": "Public",
     "stars": 1,
-    "clones_last_14_days": 2,
-    "clones_unique": 2,
+    "clones_last_14_days": 1,
+    "clones_unique": 1,
     "visitors_last_14_days": 2,
     "visitors_unique": 1,
     "images": [
@@ -383,9 +383,9 @@
     "visibility": "Public",
     "pinned": true,
     "stars": 1,
-    "clones_last_14_days": 2,
-    "clones_unique": 2,
-    "visitors_last_14_days": 37,
+    "clones_last_14_days": 4,
+    "clones_unique": 4,
+    "visitors_last_14_days": 38,
     "visitors_unique": 11,
     "images": [
       "/img/projects/MarketShark/thumbnail.png",
@@ -433,8 +433,8 @@
     "date": "2023-12-01",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 4,
-    "clones_unique": 2,
+    "clones_last_14_days": 1,
+    "clones_unique": 1,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -454,8 +454,8 @@
     "date": "2023-11-29",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
+    "clones_last_14_days": 2,
+    "clones_unique": 2,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -523,8 +523,8 @@
     "date": "2023-03-31",
     "visibility": "Public",
     "stars": 2,
-    "clones_last_14_days": 0,
-    "clones_unique": 0,
+    "clones_last_14_days": 1,
+    "clones_unique": 1,
     "visitors_last_14_days": 4,
     "visitors_unique": 2,
     "images": [
@@ -540,8 +540,8 @@
     "date": "2023-02-01",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 200,
-    "clones_unique": 85,
+    "clones_last_14_days": 197,
+    "clones_unique": 84,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -710,8 +710,8 @@
     "date": "2022-06-21",
     "visibility": "Public",
     "stars": 2,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
+    "clones_last_14_days": 3,
+    "clones_unique": 3,
     "visitors_last_14_days": 1,
     "visitors_unique": 1,
     "images": [
@@ -728,8 +728,8 @@
     "stars": 0,
     "clones_last_14_days": 4,
     "clones_unique": 3,
-    "visitors_last_14_days": 2,
-    "visitors_unique": 2,
+    "visitors_last_14_days": 3,
+    "visitors_unique": 3,
     "images": [
       "/img/projects/JacksUnblockedHub/page.png"
     ]
@@ -772,10 +772,10 @@
     "date": "2022-01-21",
     "visibility": "Public",
     "stars": 35,
-    "clones_last_14_days": 15,
-    "clones_unique": 13,
-    "visitors_last_14_days": 154,
-    "visitors_unique": 73,
+    "clones_last_14_days": 17,
+    "clones_unique": 15,
+    "visitors_last_14_days": 139,
+    "visitors_unique": 67,
     "images": [
       "/img/projects/AIOMacro/thumbnail.png",
       "/img/projects/AIOMacro/banner.png",
