@@ -121,10 +121,10 @@
     "visibility": "Public",
     "pinned": true,
     "stars": 6,
-    "clones_last_14_days": 123,
-    "clones_unique": 51,
-    "visitors_last_14_days": 14,
-    "visitors_unique": 5
+    "clones_last_14_days": 120,
+    "clones_unique": 49,
+    "visitors_last_14_days": 9,
+    "visitors_unique": 4
   },
   {
     "name": "myolfactorylab",
@@ -652,8 +652,8 @@
     "date": "2022-10-26",
     "visibility": "Public",
     "stars": 4,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
+    "clones_last_14_days": 5,
+    "clones_unique": 5,
     "visitors_last_14_days": 1,
     "visitors_unique": 1,
     "images": [
@@ -789,10 +789,10 @@
     "date": "2021-11-18",
     "visibility": "Public",
     "stars": 2,
-    "clones_last_14_days": 6,
-    "clones_unique": 6,
-    "visitors_last_14_days": 3,
-    "visitors_unique": 3,
+    "clones_last_14_days": 5,
+    "clones_unique": 5,
+    "visitors_last_14_days": 4,
+    "visitors_unique": 4,
     "images": [
       "/img/projects/SkyblockFlipper/thumbnail.png"
     ]
