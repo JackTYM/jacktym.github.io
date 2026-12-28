@@ -11,7 +11,7 @@
       "/img/projects/corvette-positraction/thumbnail.png",
       "/img/projects/corvette-positraction/collection.png"
     ],
-    "clones_last_14_days": 13,
+    "clones_last_14_days": 14,
     "clones_unique": 10,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
@@ -27,8 +27,8 @@
     "images": [
       "/img/projects/sogen/thumbnail.png"
     ],
-    "clones_last_14_days": 66,
-    "clones_unique": 13,
+    "clones_last_14_days": 63,
+    "clones_unique": 10,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -71,10 +71,10 @@
       "/img/projects/t3code/thumbnail.png",
       "/img/projects/t3code/testimonials.png"
     ],
-    "clones_last_14_days": 743,
-    "clones_unique": 149,
-    "visitors_last_14_days": 22,
-    "visitors_unique": 18
+    "clones_last_14_days": 760,
+    "clones_unique": 157,
+    "visitors_last_14_days": 23,
+    "visitors_unique": 19
   },
   {
     "name": "kingpost",
@@ -101,7 +101,7 @@
       "/img/projects/random-shit-tracker/thumbnail.png",
       "/img/projects/random-shit-tracker/browse.png"
     ],
-    "clones_last_14_days": 18,
+    "clones_last_14_days": 17,
     "clones_unique": 15,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
@@ -121,8 +121,8 @@
     "visibility": "Public",
     "pinned": true,
     "stars": 6,
-    "clones_last_14_days": 93,
-    "clones_unique": 64,
+    "clones_last_14_days": 105,
+    "clones_unique": 66,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -138,8 +138,8 @@
       "/img/projects/myolfactorylab/thumbnail.png",
       "/img/projects/myolfactorylab/report.png"
     ],
-    "clones_last_14_days": 44,
-    "clones_unique": 30,
+    "clones_last_14_days": 47,
+    "clones_unique": 32,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -150,7 +150,7 @@
     "date": "2026-06-21",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 10,
+    "clones_last_14_days": 11,
     "clones_unique": 8,
     "visitors_last_14_days": 1,
     "visitors_unique": 1
@@ -200,8 +200,8 @@
     "images": [
       "/img/projects/SkyblockItemCreator/thumbnail.png"
     ],
-    "clones_last_14_days": 12,
-    "clones_unique": 9,
+    "clones_last_14_days": 13,
+    "clones_unique": 10,
     "visitors_last_14_days": 1,
     "visitors_unique": 1
   },
@@ -225,8 +225,8 @@
     "images": [
       "/img/projects/cuttlefish-rs/thumbnail.png"
     ],
-    "clones_last_14_days": 31,
-    "clones_unique": 20,
+    "clones_last_14_days": 36,
+    "clones_unique": 19,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -241,8 +241,8 @@
     "images": [
       "/img/projects/Charmventory/thumbnail.png"
     ],
-    "clones_last_14_days": 26,
-    "clones_unique": 19,
+    "clones_last_14_days": 23,
+    "clones_unique": 17,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -257,8 +257,8 @@
     "images": [
       "/img/projects/twoteaspoons/thumbnail.png"
     ],
-    "clones_last_14_days": 16,
-    "clones_unique": 12,
+    "clones_last_14_days": 14,
+    "clones_unique": 11,
     "visitors_last_14_days": 1,
     "visitors_unique": 1
   },
@@ -293,8 +293,8 @@
     "date": "2025-02-06",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 7,
-    "clones_unique": 7,
+    "clones_last_14_days": 6,
+    "clones_unique": 6,
     "visitors_last_14_days": 3,
     "visitors_unique": 3,
     "images": [
@@ -338,8 +338,8 @@
     "stars": 1,
     "clones_last_14_days": 19,
     "clones_unique": 11,
-    "visitors_last_14_days": 3,
-    "visitors_unique": 1,
+    "visitors_last_14_days": 4,
+    "visitors_unique": 2,
     "images": [
       "/img/projects/MarketSharkHeadless/thumbnail.png",
       "/img/projects/MarketSharkHeadless/hyperion.png",
@@ -364,8 +364,8 @@
     "date": "2024-05-14",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 17,
-    "clones_unique": 14,
+    "clones_last_14_days": 14,
+    "clones_unique": 11,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -433,8 +433,8 @@
     "date": "2023-12-01",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
+    "clones_last_14_days": 3,
+    "clones_unique": 3,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -540,10 +540,10 @@
     "date": "2023-02-01",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 209,
-    "clones_unique": 86,
-    "visitors_last_14_days": 3,
-    "visitors_unique": 3,
+    "clones_last_14_days": 211,
+    "clones_unique": 85,
+    "visitors_last_14_days": 2,
+    "visitors_unique": 2,
     "images": [
       "/img/projects/jacktym.github.io/page.png"
     ]
@@ -566,8 +566,8 @@
     "date": "2022-12-20",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 13,
-    "clones_unique": 13,
+    "clones_last_14_days": 11,
+    "clones_unique": 11,
     "visitors_last_14_days": 1,
     "visitors_unique": 1,
     "images": [
@@ -581,8 +581,8 @@
     "date": "2022-12-20",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 14,
-    "clones_unique": 13,
+    "clones_last_14_days": 11,
+    "clones_unique": 10,
     "visitors_last_14_days": 2,
     "visitors_unique": 2,
     "images": [
@@ -598,8 +598,8 @@
     "date": "2022-12-14",
     "visibility": "Public",
     "stars": 1,
-    "clones_last_14_days": 8,
-    "clones_unique": 8,
+    "clones_last_14_days": 7,
+    "clones_unique": 7,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -652,8 +652,8 @@
     "date": "2022-10-26",
     "visibility": "Public",
     "stars": 4,
-    "clones_last_14_days": 11,
-    "clones_unique": 9,
+    "clones_last_14_days": 7,
+    "clones_unique": 7,
     "visitors_last_14_days": 1,
     "visitors_unique": 1,
     "images": [
@@ -757,8 +757,8 @@
     "date": "2022-03-09",
     "visibility": "Public",
     "stars": 2,
-    "clones_last_14_days": 11,
-    "clones_unique": 11,
+    "clones_last_14_days": 10,
+    "clones_unique": 10,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -772,10 +772,10 @@
     "date": "2022-01-21",
     "visibility": "Public",
     "stars": 35,
-    "clones_last_14_days": 17,
-    "clones_unique": 16,
-    "visitors_last_14_days": 90,
-    "visitors_unique": 54,
+    "clones_last_14_days": 16,
+    "clones_unique": 15,
+    "visitors_last_14_days": 105,
+    "visitors_unique": 62,
     "images": [
       "/img/projects/AIOMacro/thumbnail.png",
       "/img/projects/AIOMacro/banner.png",
@@ -791,8 +791,8 @@
     "stars": 2,
     "clones_last_14_days": 12,
     "clones_unique": 10,
-    "visitors_last_14_days": 6,
-    "visitors_unique": 5,
+    "visitors_last_14_days": 7,
+    "visitors_unique": 6,
     "images": [
       "/img/projects/SkyblockFlipper/thumbnail.png"
     ]
@@ -804,8 +804,8 @@
     "date": "2021-04-27",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 8,
-    "clones_unique": 7,
+    "clones_last_14_days": 9,
+    "clones_unique": 8,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -819,8 +819,8 @@
     "date": "2021-04-26",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 7,
-    "clones_unique": 7,
+    "clones_last_14_days": 5,
+    "clones_unique": 5,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -834,8 +834,8 @@
     "date": "2021-01-10",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 6,
-    "clones_unique": 4,
+    "clones_last_14_days": 7,
+    "clones_unique": 5,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
