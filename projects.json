@@ -11,8 +11,8 @@
       "/img/projects/corvette-positraction/thumbnail.png",
       "/img/projects/corvette-positraction/collection.png"
     ],
-    "clones_last_14_days": 15,
-    "clones_unique": 11,
+    "clones_last_14_days": 13,
+    "clones_unique": 10,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -27,8 +27,8 @@
     "images": [
       "/img/projects/sogen/thumbnail.png"
     ],
-    "clones_last_14_days": 60,
-    "clones_unique": 10,
+    "clones_last_14_days": 56,
+    "clones_unique": 8,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -45,8 +45,8 @@
     ],
     "clones_last_14_days": 7,
     "clones_unique": 6,
-    "visitors_last_14_days": 5,
-    "visitors_unique": 5
+    "visitors_last_14_days": 4,
+    "visitors_unique": 4
   },
   {
     "name": "CemuBar",
@@ -71,9 +71,9 @@
       "/img/projects/t3code/thumbnail.png",
       "/img/projects/t3code/testimonials.png"
     ],
-    "clones_last_14_days": 780,
-    "clones_unique": 160,
-    "visitors_last_14_days": 24,
+    "clones_last_14_days": 792,
+    "clones_unique": 162,
+    "visitors_last_14_days": 22,
     "visitors_unique": 20
   },
   {
@@ -101,7 +101,7 @@
       "/img/projects/random-shit-tracker/thumbnail.png",
       "/img/projects/random-shit-tracker/browse.png"
     ],
-    "clones_last_14_days": 14,
+    "clones_last_14_days": 15,
     "clones_unique": 12,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
@@ -121,8 +121,8 @@
     "visibility": "Public",
     "pinned": true,
     "stars": 6,
-    "clones_last_14_days": 133,
-    "clones_unique": 77,
+    "clones_last_14_days": 154,
+    "clones_unique": 89,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -138,8 +138,8 @@
       "/img/projects/myolfactorylab/thumbnail.png",
       "/img/projects/myolfactorylab/report.png"
     ],
-    "clones_last_14_days": 47,
-    "clones_unique": 31,
+    "clones_last_14_days": 45,
+    "clones_unique": 30,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -152,8 +152,8 @@
     "stars": 0,
     "clones_last_14_days": 9,
     "clones_unique": 6,
-    "visitors_last_14_days": 1,
-    "visitors_unique": 1
+    "visitors_last_14_days": 0,
+    "visitors_unique": 0
   },
   {
     "name": "bytewoof-portfolio",
@@ -167,8 +167,8 @@
       "/img/projects/bytewoof-portfolio/thumbnail.png",
       "/img/projects/bytewoof-portfolio/guestbook.png"
     ],
-    "clones_last_14_days": 18,
-    "clones_unique": 14,
+    "clones_last_14_days": 14,
+    "clones_unique": 10,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -200,8 +200,8 @@
     "images": [
       "/img/projects/SkyblockItemCreator/thumbnail.png"
     ],
-    "clones_last_14_days": 12,
-    "clones_unique": 9,
+    "clones_last_14_days": 14,
+    "clones_unique": 11,
     "visitors_last_14_days": 1,
     "visitors_unique": 1
   },
@@ -225,8 +225,8 @@
     "images": [
       "/img/projects/cuttlefish-rs/thumbnail.png"
     ],
-    "clones_last_14_days": 36,
-    "clones_unique": 19,
+    "clones_last_14_days": 35,
+    "clones_unique": 18,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -241,8 +241,8 @@
     "images": [
       "/img/projects/Charmventory/thumbnail.png"
     ],
-    "clones_last_14_days": 18,
-    "clones_unique": 12,
+    "clones_last_14_days": 17,
+    "clones_unique": 11,
     "visitors_last_14_days": 0,
     "visitors_unique": 0
   },
@@ -258,7 +258,7 @@
       "/img/projects/twoteaspoons/thumbnail.png"
     ],
     "clones_last_14_days": 14,
-    "clones_unique": 11,
+    "clones_unique": 10,
     "visitors_last_14_days": 1,
     "visitors_unique": 1
   },
@@ -293,10 +293,10 @@
     "date": "2025-02-06",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
-    "visitors_last_14_days": 3,
-    "visitors_unique": 3,
+    "clones_last_14_days": 3,
+    "clones_unique": 3,
+    "visitors_last_14_days": 2,
+    "visitors_unique": 2,
     "images": [
       "/img/projects/sha256-rs/thumbnail.png",
       "/img/projects/sha256-rs/k_chart.png",
@@ -364,8 +364,8 @@
     "date": "2024-05-14",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 13,
-    "clones_unique": 10,
+    "clones_last_14_days": 12,
+    "clones_unique": 9,
     "visitors_last_14_days": 4,
     "visitors_unique": 2,
     "images": [
@@ -469,8 +469,8 @@
     "date": "2023-08-20",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 6,
-    "clones_unique": 6,
+    "clones_last_14_days": 5,
+    "clones_unique": 5,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -540,8 +540,8 @@
     "date": "2023-02-01",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 233,
-    "clones_unique": 86,
+    "clones_last_14_days": 226,
+    "clones_unique": 84,
     "visitors_last_14_days": 4,
     "visitors_unique": 4,
     "images": [
@@ -566,10 +566,10 @@
     "date": "2022-12-20",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 11,
-    "clones_unique": 11,
-    "visitors_last_14_days": 1,
-    "visitors_unique": 1,
+    "clones_last_14_days": 10,
+    "clones_unique": 10,
+    "visitors_last_14_days": 0,
+    "visitors_unique": 0,
     "images": [
       "/img/projects/RoR2WiiFitBoard/board.png"
     ]
@@ -581,8 +581,8 @@
     "date": "2022-12-20",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 10,
-    "clones_unique": 9,
+    "clones_last_14_days": 9,
+    "clones_unique": 8,
     "visitors_last_14_days": 1,
     "visitors_unique": 1,
     "images": [
@@ -598,8 +598,8 @@
     "date": "2022-12-14",
     "visibility": "Public",
     "stars": 1,
-    "clones_last_14_days": 4,
-    "clones_unique": 4,
+    "clones_last_14_days": 3,
+    "clones_unique": 3,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -637,8 +637,8 @@
     "date": "2022-11-07",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 2,
-    "clones_unique": 2,
+    "clones_last_14_days": 1,
+    "clones_unique": 1,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -652,8 +652,8 @@
     "date": "2022-10-26",
     "visibility": "Public",
     "stars": 4,
-    "clones_last_14_days": 7,
-    "clones_unique": 7,
+    "clones_last_14_days": 8,
+    "clones_unique": 8,
     "visitors_last_14_days": 7,
     "visitors_unique": 6,
     "images": [
@@ -711,7 +711,7 @@
     "visibility": "Public",
     "stars": 2,
     "clones_last_14_days": 7,
-    "clones_unique": 6,
+    "clones_unique": 7,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -728,8 +728,8 @@
     "stars": 0,
     "clones_last_14_days": 6,
     "clones_unique": 6,
-    "visitors_last_14_days": 1,
-    "visitors_unique": 1,
+    "visitors_last_14_days": 0,
+    "visitors_unique": 0,
     "images": [
       "/img/projects/JacksUnblockedHub/page.png"
     ]
@@ -772,10 +772,10 @@
     "date": "2022-01-21",
     "visibility": "Public",
     "stars": 35,
-    "clones_last_14_days": 18,
-    "clones_unique": 16,
-    "visitors_last_14_days": 106,
-    "visitors_unique": 64,
+    "clones_last_14_days": 20,
+    "clones_unique": 17,
+    "visitors_last_14_days": 108,
+    "visitors_unique": 67,
     "images": [
       "/img/projects/AIOMacro/thumbnail.png",
       "/img/projects/AIOMacro/banner.png",
@@ -804,8 +804,8 @@
     "date": "2021-04-27",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 6,
-    "clones_unique": 6,
+    "clones_last_14_days": 7,
+    "clones_unique": 7,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
@@ -819,8 +819,8 @@
     "date": "2021-04-26",
     "visibility": "Public",
     "stars": 0,
-    "clones_last_14_days": 2,
-    "clones_unique": 2,
+    "clones_last_14_days": 3,
+    "clones_unique": 3,
     "visitors_last_14_days": 0,
     "visitors_unique": 0,
     "images": [
